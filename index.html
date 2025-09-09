@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         
+         .left{
+
+            margin-top: 35px;
+
+         }
+
+         #squareVal {
+            
+            font-size: 35px;
+            position: absolute;
+            bottom: 510px;
+            left : 30px;
+            background-color: cadetblue;
+            
+        }
+    
+    </style>
+</head>
+<body>
+
+    <h1>Find the Square Root</h1>
+    <p>The Square root of </p>
+    <input type="text" id="square" placeholder="Please enter your number" name="square"/>
+    <button onclick="squareRoot()">Click Me</button>
+    <div>
+    <p class="left">=</p>
+    <p id="squareVal"></p>
+    </div>
+ 
+<script>
+        function squareRoot()
+        {
+        let x = document.getElementById("square").value;
+        let square = x * x;
+        document.getElementById("squareVal").innerHTML = square;
+        }
+</script>
+
+</body>
+</html>
